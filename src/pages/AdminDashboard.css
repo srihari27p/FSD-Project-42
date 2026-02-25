@@ -1,0 +1,86 @@
+.admin-dashboard {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.cards-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.card .title {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.card .value {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin: 0.5rem 0;
+}
+
+.card .subtitle {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.recent-apps ul {
+  list-style: none;
+  padding: 0;
+}
+
+.recent-app-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 0.75rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  margin-bottom: 0.5rem;
+}
+
+.app-info {
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+}
+
+.job-title {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.app-date {
+  font-size: 0.8rem;
+  color: #999;
+}
+
+.status {
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  text-transform: capitalize;
+}
+
+.status-pending {
+  background: #fdeecd;
+  color: #b07a00;
+}
+.status-approved {
+  background: #e6f8ea;
+  color: #2d8f4e;
+}
+.status-rejected {
+  background: #ffe6e6;
+  color: #c00;
+}

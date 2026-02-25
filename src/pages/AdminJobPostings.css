@@ -1,0 +1,120 @@
+.admin-jobs {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.new-btn {
+  background: #006fff;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.posting-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.job-card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.job-card .meta {
+  display: flex;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.job-card .job-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  margin-top: 0.75rem;
+  color: #666;
+}
+
+.status {
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  text-transform: capitalize;
+}
+
+.status-open {
+  background: #e6f8ea;
+  color: #2d8f4e;
+}
+.status-closed {
+  background: #ffdeda;
+  color: #c00;
+}
+.status-filled {
+  background: #e0e0e0;
+  color: #555;
+}
+
+/* modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 600px;
+}
+
+.job-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.job-form input,
+.job-form textarea,
+.job-form select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.create-btn {
+  background: #006fff;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #333;
+  background: transparent;
+  border-radius: 4px;
+  cursor: pointer;
+}

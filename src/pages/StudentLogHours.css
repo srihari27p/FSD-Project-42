@@ -1,0 +1,159 @@
+.log-hours {
+  max-width: 1100px;
+}
+
+.hours-head h2 {
+  margin: 0;
+  font-size: 28px;
+  color: #0f172a;
+}
+
+.hours-head p {
+  margin: 6px 0 0;
+  color: #64748b;
+}
+
+.hours-summary {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(170px, 1fr));
+  gap: 12px;
+}
+
+.summary-card {
+  background: #ffffff;
+  border: 1px solid #dbe1ea;
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.summary-card span {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.summary-card strong {
+  font-size: 24px;
+  color: #0f172a;
+}
+
+.log-form {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 10px;
+}
+
+.log-form select,
+.log-form input {
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid #cdd5df;
+  border-radius: 10px;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+.log-form button {
+  height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 10px;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hours-table-wrap {
+  margin-top: 16px;
+  border: 1px solid #dbe1ea;
+  border-radius: 14px;
+  overflow-x: auto;
+  background: #ffffff;
+}
+
+.hours-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.hours-table th,
+.hours-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #edf1f6;
+  text-align: left;
+  font-size: 14px;
+  color: #334155;
+}
+
+.hours-table th {
+  background: #f8fafc;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.hours-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.status-badge.pending {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.status-badge.approved {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.status-badge.rejected {
+  color: #991b1b;
+  background: #fee2e2;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  border: 1px solid #cfd8e3;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.actions button.danger {
+  color: #b91c1c;
+  border-color: #f1c0c0;
+}
+
+.empty-text {
+  margin-top: 16px;
+  color: #64748b;
+}
+
+@media (max-width: 880px) {
+  .hours-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .log-form {
+    grid-template-columns: 1fr;
+  }
+}

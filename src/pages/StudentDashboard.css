@@ -1,0 +1,121 @@
+.student-dashboard {
+  max-width: 1200px;
+}
+
+.dashboard-hero h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0b1220;
+}
+
+.dashboard-hero p {
+  margin: 4px 0 0;
+  font-size: 16px;
+  color: #64748b;
+}
+
+.metrics-grid {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(260px, 1fr));
+  gap: 18px 22px;
+}
+
+.metric-card {
+  background: #ffffff;
+  border: 1px solid #d9dee8;
+  border-radius: 20px;
+  padding: 28px 34px 30px;
+  min-height: 190px;
+}
+
+.metric-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.metric-head h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.metric-icon {
+  width: 27px;
+  height: 27px;
+  color: #6b7280;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.metric-icon svg {
+  width: 27px;
+  height: 27px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.metric-value {
+  margin: 32px 0 2px;
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 700;
+  color: #0b1220;
+}
+
+.metric-note {
+  margin: 0;
+  font-size: 16px;
+  color: #64748b;
+}
+
+@media (max-width: 1100px) {
+  .dashboard-hero h2 {
+    font-size: 24px;
+  }
+
+  .dashboard-hero p {
+    font-size: 15px;
+  }
+
+  .metrics-grid {
+    gap: 14px;
+  }
+
+  .metric-card {
+    padding: 20px 22px 24px;
+    border-radius: 16px;
+    min-height: 160px;
+  }
+
+  .metric-head h3 {
+    font-size: 18px;
+  }
+
+  .metric-value {
+    font-size: 34px;
+    margin-top: 26px;
+  }
+}
+
+@media (max-width: 760px) {
+  .student-dashboard {
+    max-width: 100%;
+  }
+
+  .dashboard-hero h2 {
+    font-size: 28px;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}
